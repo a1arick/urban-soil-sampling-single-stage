@@ -1,0 +1,11 @@
+# Versions used to produce the committed results (Python 3.14.8)
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+shapely==2.2.0
+pyproj==3.8.0
+rasterio==1.5.2
+openpyxl==3.1.5
+osmium            # only for re-extracting OSM from .pbf (step --from-raw)

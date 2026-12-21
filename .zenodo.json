@@ -1,0 +1,44 @@
+{
+  "title": "Single-stage optimization of urban soil sampling for detecting heavy metal contamination: code and data",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Code, data and saved results for the article \"Single-stage optimization of urban soil sampling for detecting heavy metal contamination\" (submitted to Theoretical and Applied Ecology). Sampling points are chosen before fieldwork from open spatial data (OpenStreetMap, Copernicus DEM, ERA5) with an empirical Bayes prior model and a greedy criterion combining exceedance probability and uncertainty reduction. Validation uses 1960 topsoil samples from five Irish cities. Contains Irish Public Sector Data (Geological Survey Ireland) licensed under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Narova, G.",
+      "affiliation": "ITMO University",
+      "orcid": "0009-0008-2590-3894"
+    },
+    {
+      "name": "Uvarov, R. A.",
+      "affiliation": "ITMO University",
+      "orcid": "0000-0002-2792-0136"
+    },
+    {
+      "name": "Samarin, A. V.",
+      "affiliation": "HSE University",
+      "orcid": "0000-0001-6839-3558"
+    },
+    {
+      "name": "Savelev, A. G.",
+      "affiliation": "HSE University",
+      "orcid": "0009-0007-8348-4731"
+    },
+    {
+      "name": "Nazarenko, A. A.",
+      "affiliation": "HSE University",
+      "orcid": "0009-0009-8758-9383"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "soil sampling",
+    "heavy metals",
+    "empirical Bayes",
+    "spatial optimization",
+    "environmental monitoring",
+    "Tellus"
+  ]
+}

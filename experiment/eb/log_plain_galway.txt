@@ -1,0 +1,29 @@
+plain galway 500 0 14.9
+Pb {'s2': np.float64(0.364), 'rho': np.float64(3978.884), 'tau2': np.float64(0.268), 'sg': array([0., 0., 0.]), 'beta': array([3.87]), 'nll': np.float64(-4.162), 'Sbeta': array([0.]), 'beta_city': array([[4.389],
+       [3.728],
+       [3.763],
+       [3.541]]), 'L': np.int64(500), 'gam': np.int64(0)}
+Zn {'s2': np.float64(0.204), 'rho': np.float64(3100.489), 'tau2': np.float64(0.157), 'sg': array([0., 0., 0.]), 'beta': array([4.31]), 'nll': np.float64(-443.754), 'Sbeta': array([0.]), 'beta_city': array([[4.904],
+       [4.071],
+       [4.12 ],
+       [4.095]]), 'L': np.int64(500), 'gam': np.int64(0)}
+Cu {'s2': np.float64(0.272), 'rho': np.float64(3198.198), 'tau2': np.float64(0.161), 'sg': array([0., 0., 0.]), 'beta': array([3.07]), 'nll': np.float64(-372.103), 'Sbeta': array([0.]), 'beta_city': array([[3.631],
+       [3.001],
+       [2.85 ],
+       [2.754]]), 'L': np.int64(500), 'gam': np.int64(0)}
+Hg {'s2': np.float64(0.435), 'rho': np.float64(3563.254), 'tau2': np.float64(0.351), 'sg': array([0., 0., 0.]), 'beta': array([-2.05]), 'nll': np.float64(233.39), 'Sbeta': array([0.]), 'beta_city': array([[-1.614],
+       [-2.05 ],
+       [-2.079],
+       [-2.471]]), 'L': np.int64(500), 'gam': np.int64(0)}
+As {'s2': np.float64(0.165), 'rho': np.float64(2534.484), 'tau2': np.float64(0.094), 'sg': array([0., 0., 0.]), 'beta': array([2.4]), 'nll': np.float64(-785.908), 'Sbeta': array([0.]), 'beta_city': array([[2.877],
+       [2.049],
+       [2.253],
+       [2.405]]), 'L': np.int64(500), 'gam': np.int64(0)}
+Cd {'s2': np.float64(0.406), 'rho': np.float64(4326.249), 'tau2': np.float64(0.157), 'sg': array([0., 0., 0.]), 'beta': array([-0.89]), 'nll': np.float64(-354.885), 'Sbeta': array([0.]), 'beta_city': array([[ 0.248],
+       [-1.62 ],
+       [-0.796],
+       [-1.459]]), 'L': np.int64(500), 'gam': np.int64(0)}
+Ni {'s2': np.float64(0.187), 'rho': np.float64(3404.642), 'tau2': np.float64(0.058), 'sg': array([0., 0., 0.]), 'beta': array([2.94]), 'nll': np.float64(-1113.614), 'Sbeta': array([0.]), 'beta_city': array([[3.497],
+       [2.747],
+       [3.012],
+       [2.469]]), 'L': np.int64(500), 'gam': np.int64(0)}
