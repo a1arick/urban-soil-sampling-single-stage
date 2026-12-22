@@ -1,12 +1,6 @@
 # Одноэтапная оптимизация пробоотбора городских почв
 
-Код, данные и результаты к статье:
-
-> Нарова Г., Уваров Р.А., Самарин А.В., Савельев А.Г., Назаренко А.А. Одноэтапная оптимизация пробоотбора городских почв для выявления загрязнения тяжёлыми металлами // Теоретическая и прикладная экология (направлена в редакцию).
-
-Авторы: Г. Нарова, Р.А. Уваров (Университет ИТМО); А.В. Самарин, А.Г. Савельев, А.А. Назаренко (НИУ ВШЭ).
-
-Репозиторий позволяет проверить все числа, таблицу и рисунки статьи по сохранённым результатам за несколько секунд, а также полностью пересчитать эксперимент из исходных открытых данных.
+Авторы: Г. Нарова(Университет ИТМО).
 
 [English version below](#single-stage-optimization-of-urban-soil-sampling)
 
@@ -76,23 +70,9 @@ Python 3.14; версии пакетов указаны в `requirements.txt`. �
 - [Copernicus DEM GLO-30](https://copernicus-dem-30m.s3.amazonaws.com/readme.html): © DLR e.V. 2010–2014 и © Airbus Defence and Space GmbH 2014–2018, предоставлено в рамках программы Copernicus;
 - ERA5: Copernicus Climate Change Service, получено через [Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api).
 
-## Как цитировать
-
-Статья:
-
-> Нарова Г., Уваров Р.А., Самарин А.В., Савельев А.Г., Назаренко А.А. Одноэтапная оптимизация пробоотбора городских почв для выявления загрязнения тяжёлыми металлами // Теоретическая и прикладная экология (направлена в редакцию).
-
-Репозиторий:
-
-> Нарова Г., Уваров Р.А., Самарин А.В., Савельев А.Г., Назаренко А.А. Одноэтапная оптимизация пробоотбора городских почв: исходный код и данные [Электронный ресурс] https://github.com/a1arick/urban-soil-sampling-single-stage
-
-Машиночитаемое описание для цитирования — в `CITATION.cff` (кнопка «Cite this repository» на GitHub).
-
 ---
 
 # Single-stage optimization of urban soil sampling
-
-Code, data and results for the article "Single-Stage Optimization of Urban Soil Sampling for Detecting Heavy Metal Contamination" by G. Narova, R. A. Uvarov, A. V. Samarin, A. G. Savelev, A. A. Nazarenko (ITMO University; HSE University), submitted to *Theoretical and Applied Ecology*.
 
 The whole sampling network is designed before fieldwork. A prior geostatistical regression model of log-concentrations is built from open spatial data (OpenStreetMap pollution sources and land use, Copernicus DEM, ERA5 wind roses), with parameters transferred across cities by empirical Bayes. Points are selected greedily by a criterion that combines the probability of exceeding a contamination threshold (weight 1 − λ) and the reduction of prediction uncertainty (weight λ), λ = 0.5. The method is validated on 1,960 topsoil samples from five Irish cities (GSI Tellus) with a leave-one-city-out design and 40 random splits per city (60 for RMSE, λ and feature ablation; 41 for Dublin), against a categorical (quota) scheme, k-means, conditioned Latin hypercube, kriging variance minimization, mutual information maximization and random sampling.
 
@@ -100,14 +80,6 @@ The whole sampling network is designed before fieldwork. A prior geostatistical 
 - Full recomputation: `bash experiment/reproduce_all.sh` (about 6 h on 2 cores); add `--from-raw` to rebuild samples and OSM features from the raw files.
 - Article figures: `figures/fig1.png` (Fig. 1, example designs for Cork) and `figures/fig2.png` (Fig. 2, predicted vs. observed exceedances and effectiveness vs. sampling size). `figures/supplementary/figS1.png` and `figS2.png` are supplementary and not included in the article.
 - The section-to-script mapping is given in the table above.
-
-## How to cite
-
-Article: Narova G., Uvarov R. A., Samarin A. V., Savelev A. G., Nazarenko A. A. Single-stage optimization of urban soil sampling for detecting heavy metal contamination // Theoretical and Applied Ecology (submitted).
-
-Repository: Narova G., Uvarov R. A., Samarin A. V., Savelev A. G., Nazarenko A. A. Single-stage optimization of urban soil sampling: source code and data [Internet resource] https://github.com/a1arick/urban-soil-sampling-single-stage
-
-See also `CITATION.cff`.
 
 ## Licences
 
