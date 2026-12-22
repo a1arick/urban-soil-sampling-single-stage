@@ -1,6 +1,6 @@
 # Одноэтапная оптимизация пробоотбора городских почв
 
-Авторы: Г. Нарова(Университет ИТМО).
+Авторы: Г. Нарова (Университет ИТМО).
 
 [English version below](#single-stage-optimization-of-urban-soil-sampling)
 
