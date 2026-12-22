@@ -9,22 +9,6 @@ authors:
     given-names: G.
     affiliation: ITMO University
     orcid: "https://orcid.org/0009-0008-2590-3894"
-  - family-names: Uvarov
-    given-names: R. A.
-    affiliation: ITMO University
-    orcid: "https://orcid.org/0000-0002-2792-0136"
-  - family-names: Samarin
-    given-names: A. V.
-    affiliation: HSE University
-    orcid: "https://orcid.org/0000-0001-6839-3558"
-  - family-names: Savelev
-    given-names: A. G.
-    affiliation: HSE University
-    orcid: "https://orcid.org/0009-0007-8348-4731"
-  - family-names: Nazarenko
-    given-names: A. A.
-    affiliation: HSE University
-    orcid: "https://orcid.org/0009-0009-8758-9383"
 license: MIT
 repository-code: "https://github.com/a1arick/urban-soil-sampling-single-stage"
 abstract: "Code, data and saved results for a single-stage design of urban soil sampling networks aimed at detecting heavy metal contamination. Sampling points are chosen before fieldwork from open spatial data with an empirical Bayes prior model and a criterion combining exceedance probability and uncertainty reduction. Validation uses 1960 topsoil samples from five Irish cities (GSI Tellus)."
