@@ -2,11 +2,11 @@
   "title": "Single-stage optimization of urban soil sampling for detecting heavy metal contamination: code and data",
   "upload_type": "software",
   "version": "1.0.0",
-  "description": "Code, data and saved results for the article \"Single-stage optimization of urban soil sampling for detecting heavy metal contamination\" (submitted to Theoretical and Applied Ecology). Sampling points are chosen before fieldwork from open spatial data (OpenStreetMap, Copernicus DEM, ERA5) with an empirical Bayes prior model and a greedy criterion combining exceedance probability and uncertainty reduction. Validation uses 1960 topsoil samples from five Irish cities. Contains Irish Public Sector Data (Geological Survey Ireland) licensed under CC BY 4.0.",
+  "description": "Code, data and saved results for single-stage optimization of urban soil sampling for detecting heavy metal contamination. Sampling points are chosen before fieldwork from open spatial data (OpenStreetMap, Copernicus DEM, ERA5) with an empirical Bayes prior model and a sampling optimization criterion combining exceedance probability and uncertainty reduction. Validation uses 1960 topsoil samples from five Irish cities. Contains Irish Public Sector Data (Geological Survey Ireland) licensed under CC BY 4.0.",
   "creators": [
     {
-      "name": "Narova, G.",
-      "affiliation": "ITMO University",
+      "name": "Narova, Galiya",
+      "affiliation": "Faculty of Biotechnologies, ITMO University",
       "orcid": "0009-0008-2590-3894"
     }
   ],

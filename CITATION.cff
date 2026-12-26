@@ -6,8 +6,8 @@ version: 1.0.0
 date-released: 2026-12-21
 authors:
   - family-names: Narova
-    given-names: G.
-    affiliation: ITMO University
+    given-names: Galiya
+    affiliation: Faculty of Biotechnologies, ITMO University
     orcid: "https://orcid.org/0009-0008-2590-3894"
 license: MIT
 repository-code: "https://github.com/a1arick/urban-soil-sampling-single-stage"

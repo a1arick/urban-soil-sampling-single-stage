@@ -43,7 +43,7 @@ All sampling locations are chosen before fieldwork begins:
 
 1. **Prior geostatistical model** — for each element, a prior regression model of log-concentrations is built from open spatial data (OpenStreetMap pollution sources and land use, Copernicus DEM elevation, ERA5 wind roses).
 2. **Cross-city transfer** — model parameters are transferred from other cities via empirical Bayes estimation.
-3. **Sampling optimization criterion** — sampling points are selected greedily by balancing the probability of exceeding a contamination threshold (weight 1 − λ) and prediction uncertainty reduction (weight λ), with λ = 0.5.
+3. **Sampling optimization criterion** — sampling points are selected by balancing the probability of exceeding a contamination threshold (weight 1 − λ) and prediction uncertainty reduction (weight λ), with λ = 0.5.
 
 Validation is performed on **1,960 topsoil samples** across five Irish cities (Dublin, Cork, Limerick, Galway, Waterford; Geological Survey Ireland, Tellus) using a leave-one-city-out design with 40 random splits per city (60 for RMSE, λ, and feature ablation; 41 for Dublin). The approach is benchmarked against six baselines: categorical (quota) scheme, k-means, conditioned Latin hypercube (cLHS), kriging variance minimization, mutual information maximization, and random sampling.
 
