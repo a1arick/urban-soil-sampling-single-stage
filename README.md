@@ -4,16 +4,16 @@
 
 [![Python 3.14](https://img.shields.io/badge/Python-3.14-3776AB?style=flat-square&logo=python&logoColor=white)](requirements.txt)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)](LICENSE)
-[![Research: Ecology](https://img.shields.io/badge/Research-Ecology-6c757d?style=flat-square)](#method)
+[![Research: Ecology](https://img.shields.io/badge/Research-Ecology-6c757d?style=flat-square)](#research-methodology)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--2590--3894-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-2590-3894)
 
 **English** | [Русский](#ru)
 
 Geostatistical optimization of urban soil sampling networks for heavy metal contamination detection.
 
-**Author:** G. Narova (ITMO University)
+**Software author:** Galiya Narova (PhD student, Faculty of Biotechnologies, ITMO University)
 
-## Overview
+## Study overview
 
 | 1,960 | 5 | 6 |
 | :---: | :---: | :---: |
@@ -25,7 +25,7 @@ Geostatistical optimization of urban soil sampling networks for heavy metal cont
   <em>Fig. 1. Example sampling network designs in Cork: developed method, categorical scheme, and random sampling.</em>
 </p>
 
-## Quick start
+## Verification of numerical results
 
 Verify all reported numbers, tables, and statistical tests from the saved results in a few seconds:
 
@@ -37,17 +37,17 @@ python3 check_numbers.py
 
 The script outputs sample counts per city, summary tables, per-city gains, Benjamini–Hochberg adjusted comparisons, bootstrap confidence intervals, sensitivity to λ, feature ablation, threshold robustness, results at n₀ = 0, and exceedance count forecasts.
 
-## Method
+## Research methodology
 
 All sampling locations are chosen before fieldwork begins:
 
 1. **Prior geostatistical model** — for each element, a prior regression model of log-concentrations is built from open spatial data (OpenStreetMap pollution sources and land use, Copernicus DEM elevation, ERA5 wind roses).
 2. **Cross-city transfer** — model parameters are transferred from other cities via empirical Bayes estimation.
-3. **Greedy selection criterion** — sampling points are selected greedily by balancing the probability of exceeding a contamination threshold (weight 1 − λ) and prediction uncertainty reduction (weight λ), with λ = 0.5.
+3. **Sampling optimization criterion** — sampling points are selected greedily by balancing the probability of exceeding a contamination threshold (weight 1 − λ) and prediction uncertainty reduction (weight λ), with λ = 0.5.
 
 Validation is performed on **1,960 topsoil samples** across five Irish cities (Dublin, Cork, Limerick, Galway, Waterford; Geological Survey Ireland, Tellus) using a leave-one-city-out design with 40 random splits per city (60 for RMSE, λ, and feature ablation; 41 for Dublin). The approach is benchmarked against six baselines: categorical (quota) scheme, k-means, conditioned Latin hypercube (cLHS), kriging variance minimization, mutual information maximization, and random sampling.
 
-## Results & Figures
+## Computational experiment results
 
 <p align="center">
   <img src="figures/fig2.png" alt="Predicted vs. observed exceedances and sampling effectiveness" width="100%">
@@ -73,7 +73,7 @@ Validation is performed on **1,960 topsoil samples** across five Irish cities (D
 
 </details>
 
-## Full reproduction
+## Reproduction of computational experiments
 
 ```bash
 cd experiment
@@ -95,7 +95,7 @@ For `--from-raw`, download [ireland-and-northern-ireland-latest.osm.pbf](https:/
 
 Core modules: `features.py` (spatial features), `model.py` (prior model), `fit_eb.py` (empirical Bayes transfer), `sel.py` (selection criterion and baselines).
 
-## Environment
+## Computational environment
 
 Tested with **Python 3.14**; exact package versions are pinned in [`requirements.txt`](requirements.txt). All random splits use fixed seeds for deterministic reproduction.
 
@@ -105,7 +105,7 @@ If you use this code or data, please cite this repository via [`CITATION.cff`](C
 
 > Narova, G. (2026). *Single-stage optimization of urban soil sampling for detecting heavy metal contamination: code and data*. https://github.com/a1arick/urban-soil-sampling-single-stage
 
-## Licenses
+## Licensing
 
 - **Code:** [MIT License](LICENSE) — Copyright © 2026 G. Narova.
 - **Third-party data:**
@@ -124,9 +124,9 @@ If you use this code or data, please cite this repository via [`CITATION.cff`](C
 
 Геостатистическая оптимизация сетей пробоотбора городских почв для выявления загрязнения тяжёлыми металлами.
 
-**Автор:** Г. Нарова (Университет ИТМО) · [ORCID](https://orcid.org/0009-0008-2590-3894)
+**Автор программного обеспечения:** Галия Нарова (аспирант, факультет биотехнологий, Университет ИТМО) · [ORCID](https://orcid.org/0009-0008-2590-3894)
 
-## Обзор
+## Общая характеристика исследования
 
 | 1 960 | 5 | 6 |
 | :---: | :---: | :---: |
@@ -134,7 +134,7 @@ If you use this code or data, please cite this repository via [`CITATION.cff`](C
 
 Репозиторий позволяет за несколько секунд проверить все числа, таблицы и рисунки по сохранённым результатам, а также полностью пересчитать эксперимент из исходных открытых данных.
 
-## Быстрый старт
+## Проверка численных результатов
 
 ```bash
 pip install -r requirements.txt
@@ -144,17 +144,17 @@ python3 check_numbers.py
 
 Скрипт выводит число проб по городам, сводную таблицу, приросты по городам, результаты поправки Бенджамини–Хохберга, медианы с бутстреп-интервалами, влияние параметра λ, абляцию признаков, устойчивость к выбору порога, результаты при n₀ = 0 и проверку прогноза числа превышений.
 
-## Метод
+## Методология исследования
 
 Все точки пробоотбора выбираются до начала полевых работ:
 
 1. **Априорная геостатистическая модель** — для каждого элемента строится регрессионная модель логарифма концентрации по открытым пространственным данным (источники загрязнения и застройка из OpenStreetMap, рельеф Copernicus DEM, розы ветров ERA5).
 2. **Перенос параметров** — параметры модели переносятся с других территорий с помощью эмпирического байесовского оценивания.
-3. **Жадный критерий отбора** — точки выбираются по критерию, объединяющему вероятность превышения порогового уровня загрязнения (вес 1 − λ) и снижение неопределённости прогноза (вес λ), λ = 0,5.
+3. **Критерий оптимизации пробоотбора** — точки выбираются по критерию, объединяющему вероятность превышения порогового уровня загрязнения (вес 1 − λ) и снижение неопределённости прогноза (вес λ), λ = 0,5.
 
 Проверка выполнена на **1 960 пробах поверхностного слоя почв** пяти городов Ирландии (Дублин, Корк, Лимерик, Голуэй, Уотерфорд; Geological Survey Ireland, Tellus). Каждый город поочерёдно исключался из оценивания параметров, затем 40 раз случайно делился на допустимые точки и контрольную выборку (для RMSE, параметра λ и абляции признаков — 60 раз, для Дублина — 41). Метод сравнивался с шестью базовыми схемами: категориальной (квотной), методом k-средних, условным латинским гиперкубом, минимизацией дисперсии кригинга, максимизацией взаимной информации и случайным отбором.
 
-## Где какие результаты
+## Результаты вычислительных экспериментов
 
 <details>
 <summary><strong>Таблица соответствия разделов, скриптов и файлов результатов</strong></summary>
@@ -174,7 +174,7 @@ python3 check_numbers.py
 
 </details>
 
-## Полный пересчёт
+## Воспроизведение вычислительных экспериментов
 
 ```bash
 cd experiment
@@ -196,7 +196,7 @@ bash reproduce_all.sh --from-raw  # также пересобрать пробы
 
 Основные модули: `features.py` (признаки), `model.py` (априорная модель), `fit_eb.py` (эмпирический байесовский перенос параметров), `sel.py` (критерий отбора и методы сравнения).
 
-## Окружение
+## Вычислительная среда
 
 Python 3.14; версии пакетов указаны в [`requirements.txt`](requirements.txt). Случайные разбиения фиксированы начальными значениями генератора, поэтому повторный запуск даёт те же результаты.
 
@@ -206,7 +206,7 @@ Python 3.14; версии пакетов указаны в [`requirements.txt`](
 
 > Нарова Г. (2026). *Одноэтапная оптимизация пробоотбора городских почв: исходный код и данные*. https://github.com/a1arick/urban-soil-sampling-single-stage
 
-## Лицензии
+## Условия лицензирования
 
 - **Код:** лицензия [MIT](LICENSE) — Copyright © 2026 G. Narova.
 - **Данные третьих сторон:**
